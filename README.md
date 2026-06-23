@@ -1,7 +1,7 @@
 Hi! I'm Willie Buechele
 
-I'm interested in a large variety of technologies including machine learning, quantum computing, cryptocurrencies, video game development, and good old full stack development
-I'm currently studying React and Javascript for creating single page applications, as well as machine learning in Python
-I'm looking to collaborate on web applications and open source projects related to my interests
+I am a Cloud Engineer focused on using AWS and other cloud services to architect secure, cost-optimized systems in the cloud.
+I am a certified AWS Cloud Practitioner and working on obtaining my Solutions Architect Associate certifation.
+I have over 3 years in IT and web development, including experience with hybrid cloud environments using AWS and kubernetes.
 
 You can reach me at my email at buechelewd@gmail.com
